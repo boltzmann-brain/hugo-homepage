@@ -6,8 +6,14 @@ draft: false
 
 ## Work
 
+#### Senior Machine Learning Engineer, Gray Swan
+2026-present
+
+- Create and maintain datasets for training, testing, and validating LLM-based agents.
+- Fine-tune and evaluate guardrail models that catch prompt injections and policy-violating behavior.
+
 #### Senior Applied Scientist, Vijil
-2024-present
+2024-2026
 
 - Improve and create automated methods to evaluate the trustworthiness and ethical aspects of large language models. Conducted quality control on red-teaming prompts from academic research; evaluated and improved on methods for detecting undesirable model responses.
 - Contribute to and maintain codebase containing large quantities of red-teaming prompt objects and detectors of undesirable model responses.

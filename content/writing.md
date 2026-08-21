@@ -10,7 +10,7 @@ I can also provide writing samples that aren't publicly available upon request.
 
 ## Messagebird writing samples
 
-These tutorials for sample Flask/Python apps demo-ing a REST API are from a freelance gig I had a few years ago. I wrote both the sample apps and the tutorials.
+These tutorials for sample Flask/Python apps demo-ing a REST API are from a freelance gig I had several years ago. I wrote both the sample apps and the tutorials.
 
 - [Verify voice guide](https://github.com/messagebirdguides/verify-voice-guide-python)
 - [Notifications guide](https://github.com/messagebirdguides/notifications-guide-python)
