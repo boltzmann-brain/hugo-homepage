@@ -12,4 +12,4 @@ Prior to this, I was a technical writer for a variety of software products, rang
 
 I'm currently based in Pittsburgh, Pennsylvania, and you can contact me at [my first name]@fastmail.com.
 
-For academic philosophy organizations reaching out to me for any work or advice, please read my [policy](policy.md) before doing so.
+For academic philosophy organizations reaching out to me for any work or advice, please read my [policy](/policy) before doing so.

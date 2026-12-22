@@ -1,4 +1,8 @@
-# Labor policy for philosophers
+---
+title: "Labor Policy for philosophers"
+draft: false
+---
+
 
 My policy is to charge the prevailing market rate for my labor, plus add-ons, for work performed for philosophy organizations. Work includes talks, serving on committees, consulting, or really anything that takes up my time. I will consider exceptions for organizations that serve marginalized people,* but what follows applies to the vast majority of organizations.
 
